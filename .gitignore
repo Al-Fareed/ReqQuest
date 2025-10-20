@@ -137,3 +137,71 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Gradle build folders
+/build/
+.gradle/
+out/
+.idea/
+# Gradle Wrapper files (optional: only ignore if not committed intentionally)
+/gradle/wrapper/gradle-wrapper.jar
+
+# Gradle cache
+.gradle/
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
+/bin/
+
+# IntelliJ IDEA
+/.idea/
+/*.iml
+/out/
+/*.ipr
+/*.iws
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+
+# Ignore sensitive configuration
+local.properties
+
+# Optional: ignore distribution packages
+*.jar
+*.war
+*.ear
+
+# Test reports
+/test-results/
+/build/reports/tests/
