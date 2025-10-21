@@ -23,7 +23,7 @@ dependencies {
     // https://mvnrepository.com/artifact/org.projectlombok/lombok
     implementation("org.projectlombok:lombok:1.18.42")
     // https://mvnrepository.com/artifact/com.github.javafaker/javafaker
-    implementation group: 'com.github.javafaker', name: 'javafaker', version: '1.0.2'
+    implementation group: 'com.github.javafaker', name: 'javafaker', version: '1.0.1'
 }
 
 testing {
