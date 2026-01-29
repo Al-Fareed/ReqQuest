@@ -7,6 +7,13 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class Routes {
 
-    public static String BASE_PATH = ConfigLoader.get("BASE_URL");
-
+    public static String getBaseURI(String service) {
+        return switch (service) {
+            case "idp-adapter-service" -> ConfigLoader.get("IDP_ADAPTER_URL");
+            case "short-url-service" -> ConfigLoader.get("SHORT_URL");
+            case "ui-config-service" -> ConfigLoader.get("UI_CONFIG_URL");
+            case "base-url" -> ConfigLoader.get("KULU_GW");
+            default -> "";
+        };
+    }
 }

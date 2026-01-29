@@ -93,8 +93,6 @@ dist
 
 # vuepress v2.x temp and cache directory
 .temp
-.cache
-
 # Sveltekit cache directory
 .svelte-kit/
 
@@ -149,13 +147,14 @@ build
 .gradle/
 out/
 .idea/
+gradle/
+gradlew
+gradlew.bat
+gradle.properties
+.gitattributes
 # Gradle Wrapper files (optional: only ignore if not committed intentionally)
 /gradle/wrapper/gradle-wrapper.jar
 
-# Gradle cache
-.gradle/
-
-# Eclipse
 /.classpath
 /.project
 /.settings/
@@ -170,7 +169,6 @@ out/
 
 # NetBeans
 /nbproject/private/
-/build/
 /nbbuild/
 /dist/
 /nbdist/
@@ -183,17 +181,12 @@ out/
 Thumbs.db
 ehthumbs.db
 
-# Logs
-*.log
-
 # Temporary files
 *.tmp
 *.swp
 *.swo
 
 # Environment files
-.env
-
 # Ignore sensitive configuration
 local.properties
 
