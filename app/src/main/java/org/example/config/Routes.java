@@ -12,6 +12,7 @@ public class Routes {
             case "idp-adapter-service" -> ConfigLoader.get("IDP_ADAPTER_URL");
             case "short-url-service" -> ConfigLoader.get("SHORT_URL");
             case "ui-config-service" -> ConfigLoader.get("UI_CONFIG_URL");
+            case "base-url" -> ConfigLoader.get("KULU_GW");
             default -> "";
         };
     }

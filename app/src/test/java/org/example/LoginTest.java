@@ -2,7 +2,9 @@ package org.example;
 
 import org.testng.annotations.Test;
 
-public class Login {
+import static io.restassured.RestAssured.given;
+
+public class LoginTest {
     @Test
     public void userLogin(){
 
